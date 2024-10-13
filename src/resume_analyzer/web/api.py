@@ -8,6 +8,8 @@ from pathlib import Path
 
 from ..core.analyzer import ResumeAnalyzer
 from ..core.models import JobDescription
+from ..utils.validators import validate_pdf_file
+from ..utils.logger import logger
 
 
 app = FastAPI(
