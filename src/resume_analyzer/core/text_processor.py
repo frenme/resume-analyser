@@ -8,6 +8,7 @@ class TextProcessor:
     def __init__(self):
         try:
             self.nlp = spacy.load("en_core_web_sm")
+            self.nlp.max_length = 2000000
         except OSError:
             print("spaCy model not found. Run: python -m spacy download en_core_web_sm")
             self.nlp = None
