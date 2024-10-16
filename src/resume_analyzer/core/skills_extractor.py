@@ -16,7 +16,8 @@ class SkillsExtractor:
             'gcp', 'linux', 'windows', 'macos', 'mysql', 'postgresql', 'mongodb',
             'redis', 'elasticsearch', 'spark', 'hadoop', 'kafka', 'rabbitmq',
             'microservices', 'restapi', 'graphql', 'oauth', 'jwt', 'ci/cd', 'devops',
-            'agile', 'scrum', 'kanban', 'jira', 'confluence', 'slack', 'teams'
+            'agile', 'scrum', 'kanban', 'jira', 'confluence', 'slack', 'teams',
+            'fastapi', 'pytest', 'nginx', 'apache', 'terraform', 'ansible'
         }
         
         self.soft_skills = {
