@@ -13,7 +13,7 @@ class PDFParser:
             
             for page_num in range(len(doc)):
                 page = doc[page_num]
-                text += page.get_text()
+                text += page.get_text() + "\n"
             
             doc.close()
             return text.strip()
